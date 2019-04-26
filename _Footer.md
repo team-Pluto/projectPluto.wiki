@@ -1,1 +1,1 @@
-Project Pluto
+If anything is incorrect, or isn't working, please contact the messenger team.
