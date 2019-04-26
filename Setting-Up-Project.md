@@ -89,3 +89,15 @@ Go back to SourceTree and navigate to the "Clone" tab. Paste the copied link int
 ![Imgur](https://i.imgur.com/cdqzw2I.png)
 
 At this point you should be all done. You should be able to see the cloned files as well as other information related to the project in your SourceTree.
+
+# Opening Project
+
+Once you've cloned the repo and setup Unity Hub, you should be able to open the project. Go to Unity Hub and navigate to the "Projects" tab. If you see the project already showing in the list, great! Otherwise, click on "Open" on the top right corner and navigate to the project directory.
+
+![Imgur](https://i.imgur.com/F3p6PVu.png)
+
+You should now see "ProjectPluto" in your list of projects. To open the project, just select "ProjectPluto" from the list. If a pop-up comes out, make sure you select Unity 2019.1.0f2.
+
+![Imgur](https://i.imgur.com/GkF73JQ.png)
+
+You should now be all set to work on ProjectPluto.
