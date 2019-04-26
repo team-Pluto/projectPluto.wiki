@@ -45,4 +45,32 @@ You should have the following window open up. Go to the "Authentication" tab.
 
 ![Imgur](https://i.imgur.com/18wwso1.png)
 
+Then click on the "Add" button to add your Git account.
 
+![Imgur](https://i.imgur.com/06D6iXw.png)
+
+From here, choose "Basic" and input your username. Click refresh password and log in to your account.
+
+![Imgur](https://i.imgur.com/NcslXLg.png)
+
+Once that's done, you can now move on to cloning the repo. First you'll need to accept our invitation to collaborate, which should be in your email linked to your Github account.
+
+![Imgur](https://i.imgur.com/dogekON.png)
+
+Accept the invitation.
+
+![Imgur](https://i.imgur.com/gUiwQkf.png)
+
+You should be redirect to the repo main page:
+
+![Imgur](https://i.imgur.com/EYgyfRO.png)
+
+From here, click on the "Clone" button on the top right, and copy the link that pops up.
+
+![Imgur](https://i.imgur.com/RzwnCbN.png)
+
+Go back to SourceTree and navigate to the "Clone" tab. Paste the copied link into the first field. If you want to change where the files will be saved on your computer, change the path in the second field by pressing "Browse" and navigating to where you want it to be. Hit the "Clone" button at the bottom once satisfied with your inputs.
+
+![Imgur](https://i.imgur.com/cdqzw2I.png)
+
+At this point you should be all done. You should be able to see the cloned files as well as other information related to the project in your SourceTree.
