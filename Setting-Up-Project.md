@@ -24,8 +24,15 @@ Once you have Unity Hub all setup, make sure you navigate to the "Installs" tab.
 
 If you don't see the Unity version 2019.1.0f2 in the list, go to the "Official Releases" tab on the left side and install Unity 2019.1.0f2. You should now have the correct version of Unity for this project.
 
-# Source Tree Setup
+# Github Setup
 
+Prior to downloading SourceTree, you should setup your own Github account if you don't have one already. Follow this link and follow the instructions to make one.
+
+[Github Account Signup](https://github.com/join?source=header-home)
+
+Once you've created it, please message someone on the "messenger" team to add you to the project.
+
+# Source Tree Setup
 
 If you don't yet have a source control program, we recommend using SourceTree. Before we download it, we have to create an account on BitBucket (it requires you to have one). Go to this link, and follow the instructions to make a BitBucket account.
 
