@@ -121,7 +121,7 @@ If you ever want to add an image to your page, you will have to a bit of work. I
 Alt Text: Alternate text that will display if the image URL is broken.
 Image URL: The link to the image you want to show.
 
-It is recommended that if you want to put a new image that doesn't exist on the internet that you use Imgur. Simply upload the image to your own account, and click on the top right, and navigate to "Get share links":
+It is recommended that if you want to put a new image that doesn't exist on the internet that you use Imgur. **If anybody has a better recommendation for an image hosting site, let the messenger team know.** Simply upload the image to your own account, and click on the top right, and navigate to "Get share links":
 
 ![Imgur](https://i.imgur.com/0gg2pbF.png)
 
