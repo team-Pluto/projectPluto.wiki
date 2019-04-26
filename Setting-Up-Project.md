@@ -1,3 +1,5 @@
+**If anything is incorrect here please contact the messenger team to fix it so others can have a clear tutorial**
+
 To get started working on Project Pluto, you will need to have the following things set up.
 
 1. Unity Hub (not technically required but will help going forward since it allows for multiple Unity version installations)
