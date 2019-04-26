@@ -22,7 +22,11 @@ Once you have Unity Hub all setup, make sure you navigate to the "Installs" tab.
 
 ![Imgur](https://i.imgur.com/dX8B5o1.png)
 
-If you don't see the Unity version 2019.1.0f2 in the list, go to the "Official Releases" tab on the left side and install Unity 2019.1.0f2. You should now have the correct version of Unity for this project.
+If you don't see the Unity version 2019.1.0f2 in the list, go to the "Official Releases" tab on the left side and install Unity 2019.1.0f2. 
+
+![Imgur](https://i.imgur.com/NcawHHO.png)
+
+You should now have the correct version of Unity.
 
 # Github Setup
 
