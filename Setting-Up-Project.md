@@ -24,10 +24,6 @@ Once you have Unity Hub all setup, make sure you navigate to the "Installs" tab.
 
 If you don't see the Unity version 2019.1.0f2 in the list, go to the "Official Releases" tab on the left side and install Unity 2019.1.0f2. You should now have the correct version of Unity for this project.
 
-# Github Setup
-
-If you already have a Github account, you only need to accept the invitation and then clone from this link:
-
 # Source Tree Setup
 
 
