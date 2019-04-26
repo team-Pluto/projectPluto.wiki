@@ -1,4 +1,3 @@
-# Setting Up Project
 To get started working on Project Pluto, you will need to have the following things set up.
 
 1. Unity Hub (not technically required but will help going forward since it allows for multiple Unity version installations)
@@ -11,6 +10,8 @@ If you have all of that setup, then simply clone the directory in Source Tree wi
 https://github.com/team-Pluto/projectPluto.git
 
 If not, please follow the steps below to get everything set up. If you are missing anything above, please jump to the installation portion you need.
+
+***
 
 # Unity Hub Installation
 
@@ -35,6 +36,8 @@ Prior to downloading SourceTree, you should setup your own Github account if you
 [Github Account Signup](https://github.com/join?source=header-home)
 
 Once you've created it, please message someone on the "messenger" team to add you to the project.
+
+***
 
 # Source Tree Setup
 
@@ -89,6 +92,8 @@ Go back to SourceTree and navigate to the "Clone" tab. Paste the copied link int
 ![Imgur](https://i.imgur.com/cdqzw2I.png)
 
 At this point you should be all done. You should be able to see the cloned files as well as other information related to the project in your SourceTree.
+
+***
 
 # Opening Project
 
