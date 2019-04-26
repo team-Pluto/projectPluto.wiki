@@ -14,7 +14,15 @@ If not, please follow the steps below to get everything set up. If you are missi
 
 # Unity Hub Installation
 
-# Unity Installation
+If you don't have Unity Hub installed, follow the link below to get it installed.
+
+[Download Unity Hub](https://store.unity.com/download?ref=personal&_ga=2.234540254.174783635.1556303833-1182228711.1554240592)
+
+Once you have Unity Hub all setup, make sure you navigate to the "Installs" tab. It should by default display all the installed versions of Unity it can detect on your device.
+
+![Imgur](https://i.imgur.com/dX8B5o1.png)
+
+If you don't see the Unity version 2019.1.0f2 in the list, go to the "Official Releases" tab on the left side and install Unity 2019.1.0f2. You should now have the correct version of Unity for this project.
 
 # Github Setup
 
