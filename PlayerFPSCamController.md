@@ -7,6 +7,7 @@ Pressing escape will unlock your cursor so you can stop the demo. Click the Left
 
 ### Public
 Mouse Sensitivity: Affects how sensitive the camera is to your mouse.
+
 Invert_y : If set to true, then moving your mouse down makes the camera look up. 
 
 ### Serialized
